@@ -1,5 +1,3 @@
-## Privacy Policy (Template) — Send&
-
 Last updated: 02/02/2026
 
 ### Summary
